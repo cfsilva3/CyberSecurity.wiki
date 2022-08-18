@@ -1,0 +1,6 @@
+![jenny](https://user-images.githubusercontent.com/61276577/185279659-6638e4a0-18d4-475d-bfcf-dd22362bbf91.JPG)
+![joe](https://user-images.githubusercontent.com/61276577/185279661-ba5c7094-8bac-43e7-b150-acc1b82db22d.JPG)
+![joe2](https://user-images.githubusercontent.com/61276577/185279662-4dc2ec41-5abf-45dc-a195-8cad44cd85f5.JPG)
+![joe3](https://user-images.githubusercontent.com/61276577/185279663-48895732-0ef9-46b4-8f2b-5e28eb6a2720.JPG)
+![pwd](https://user-images.githubusercontent.com/61276577/185279664-647b4fdf-b715-4045-ab29-736b956acb58.JPG)
+![sudo](https://user-images.githubusercontent.com/61276577/185279665-772917e8-6dbb-42a5-ab05-f7a69a183e11.JPG)
